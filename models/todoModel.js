@@ -8,6 +8,7 @@ const todoSchema = new mongoose.Schema({
   status: {
     type: Boolean,
     required: true,
+    default: false,
   },
   email: String,
 });
